@@ -86,10 +86,10 @@ Sem comprometer a navegação já existente do aplicativo.
 ## Protótipo
 
 🔗 Protótipo navegável (Figma):
-https://www.figma.com/proto/ulkezC9l3TGFfxouBfnjoB/prot%C3%B3tipo-celular?node-id=40-345&p=f&t=ewsXzdrqZf4kSP01-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A4&show-proto-sidebar=1
+https://www.figma.com/proto/8cvtsZ9vd87wmhJzgoCTqb/Prot%C3%B3tipo-Evento?node-id=1-4&p=f&t=t9V2SHjG5anuwD3E-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A4&show-proto-sidebar=1
 
 🔗 Projeto completo (Figma):
-https://www.figma.com/design/ulkezC9l3TGFfxouBfnjoB/prot%C3%B3tipo-celular?node-id=0-1&t=nmxvh6mu2dlUbRvs-1
+https://www.figma.com/design/8cvtsZ9vd87wmhJzgoCTqb/Prot%C3%B3tipo-Evento?node-id=0-1&t=R84drZfyu8aZwdo9-1
 
 ---
 

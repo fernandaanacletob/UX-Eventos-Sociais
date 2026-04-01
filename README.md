@@ -85,10 +85,10 @@ Sem comprometer a navegação já existente do aplicativo.
 
 ## Protótipo
 
-🔗 Protótipo navegável (Figma):
+Protótipo navegável (Figma):
 https://www.figma.com/proto/8cvtsZ9vd87wmhJzgoCTqb/Prot%C3%B3tipo-Evento?node-id=1-4&p=f&t=t9V2SHjG5anuwD3E-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A4&show-proto-sidebar=1
 
-🔗 Projeto completo (Figma):
+Projeto completo (Figma):
 https://www.figma.com/design/8cvtsZ9vd87wmhJzgoCTqb/Prot%C3%B3tipo-Evento?node-id=0-1&t=R84drZfyu8aZwdo9-1
 
 ---

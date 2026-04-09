@@ -85,11 +85,9 @@ Sem comprometer a navegação já existente do aplicativo.
 
 ## Protótipo
 
-🔗 Protótipo navegável (Figma):
-https://www.figma.com/proto/8cvtsZ9vd87wmhJzgoCTqb/Prot%C3%B3tipo-Evento?node-id=1-4&p=f&t=t9V2SHjG5anuwD3E-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A4&show-proto-sidebar=1
+[**Acessar Protótipo Navegável**](https://www.figma.com/proto/8cvtsZ9vd87wmhJzgoCTqb/Prot%C3%B3tipo-Evento?node-id=1-4&p=f&t=t9V2SHjG5anuwD3E-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A4&show-proto-sidebar=1)
 
-🔗 Projeto completo (Figma):
-https://www.figma.com/design/8cvtsZ9vd87wmhJzgoCTqb/Prot%C3%B3tipo-Evento?node-id=0-1&t=R84drZfyu8aZwdo9-1
+[**Visualizar Arquivo de Design**](https://www.figma.com/design/8cvtsZ9vd87wmhJzgoCTqb/Prot%C3%B3tipo-Evento?node-id=0-1&t=R84drZfyu8aZwdo9-1)
 
 ---
 
@@ -100,7 +98,7 @@ A funcionalidade proposta transforma a organização de eventos em uma experiên
 ---
 
 ## Autores
-
-* Fernanda Anacleto Barbosa
+**Este projeto foi desenvolvido de forma colaborativa por:**
+* [Fernanda Anacleto](https://github.com/fernandaanacletob)
 * Livya Carneiro
-* Vinicius Ramos
+* [Vinicius Ramos](https://github.com/viniesr)

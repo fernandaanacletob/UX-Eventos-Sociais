@@ -100,5 +100,5 @@ A funcionalidade proposta transforma a organização de eventos em uma experiên
 ## Autores
 **Este projeto foi desenvolvido de forma colaborativa por:**
 * [Fernanda Anacleto](https://github.com/fernandaanacletob)
-* Livya Carneiro
+* [Livya Carneiro](https://github.com/livyatrindade)
 * [Vinicius Ramos](https://github.com/viniesr)
